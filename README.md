@@ -1,2 +1,0 @@
-# LinuxDevOps_Daniel
-Maquina 
